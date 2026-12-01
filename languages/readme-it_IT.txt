@@ -87,6 +87,9 @@ Sì. L'interfaccia è in inglese con una traduzione italiana completa, e le stri
 
 == Changelog ==
 
+= 0.9.8 =
+* La riga del copyright del footer non usa più una funzione deprecata da WordPress 6.7.
+
 = 0.9.7 =
 * La riga del copyright del footer ora accetta link (e grassetto, corsivo e a capo), così puoi collegare le pagine di privacy e cookie policy.
 
