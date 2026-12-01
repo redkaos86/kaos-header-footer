@@ -316,8 +316,8 @@ class KAOSHF_Presets {
 
 	private static function copyright( $o ) {
 		$text = '' !== $o['copyright'] ? $o['copyright'] : '© {year} ' . get_bloginfo( 'name' );
-		$text = wp_kses( str_replace( '{year}', gmdate( 'Y' ), $text ), KAOSHF_Options::copyright_tags() );
-		return '<p class="khf-copy">' . wp_targeted_link_rel( $text ) . '</p>';
+		// Browsers treat target="_blank" links as rel="noopener" on their own.
+		return '<p class="khf-copy">' . wp_kses( str_replace( '{year}', gmdate( 'Y' ), $text ), KAOSHF_Options::copyright_tags() ) . '</p>';
 	}
 
 	private static function cta( $o, $class ) {
