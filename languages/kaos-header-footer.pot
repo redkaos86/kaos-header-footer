@@ -2789,3 +2789,26 @@ msgstr ""
 msgid "Section %d"
 msgstr ""
 
+#: includes/class-khf-presets.php:150
+msgid "Particles (they scatter on hover)"
+msgstr ""
+
+#: assets/js/editor.js:847
+msgid "Particle size (px)"
+msgstr ""
+
+#: assets/js/editor.js:848
+msgid "Particle speed (1-10)"
+msgstr ""
+
+#: assets/js/editor.js:849
+msgid "Number of particles (1-10)"
+msgstr ""
+
+#: assets/js/editor.js:850
+msgid "Scatter radius (px)"
+msgstr ""
+
+#: assets/js/editor.js:850
+msgid "How far the particles are pushed away when the pointer passes over a word."
+msgstr ""

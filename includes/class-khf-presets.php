@@ -147,6 +147,7 @@ class KAOSHF_Presets {
 			'glow'             => __( 'Glow', 'kaos-header-footer' ),
 			'strike'           => __( 'Strikethrough', 'kaos-header-footer' ),
 			'arrow'            => __( 'Arrow ↗ in front of the item', 'kaos-header-footer' ),
+			'particles'        => __( 'Particles (they scatter on hover)', 'kaos-header-footer' ),
 			'none'             => __( 'No effect', 'kaos-header-footer' ),
 		);
 	}

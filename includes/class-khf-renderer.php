@@ -391,6 +391,12 @@ class KAOSHF_Renderer {
 			$v['--khf-bw']     = (int) $o['burger_w'] . 'px';
 			$v['--khf-bradius'] = $radius[ $o['burger_shape'] ];
 			$v['--khf-mfx-d']  = (int) $o['mfx_ms'] . 'ms';
+			if ( 'particles' === $o['menu_fx'] ) {
+				$v['--khf-pfx-size']   = (int) $o['pfx_size'];
+				$v['--khf-pfx-speed']  = (int) $o['pfx_speed'];
+				$v['--khf-pfx-amount'] = (int) $o['pfx_amount'];
+				$v['--khf-pfx-radius'] = (int) $o['pfx_radius'];
+			}
 			$v['--khf-hi']     = (int) $o['hover_img_size'] . 'px';
 			$v['--khf-zgap']   = (int) $o['zone_gap'] . 'px';
 			$v['--khf-zcgap']  = (int) $o['zone_cgap'] . 'px';

@@ -818,6 +818,7 @@
 		var fx = opts(C.menuFx);
 		var on = function () { return S.opts.hover_img !== 'none'; };
 		var mega = function () { return S.opts.sub_style === 'mega'; };
+		var particles = function () { return S.opts.menu_fx === 'particles'; };
 		return [
 			section(__( 'Text and spacing of items', 'kaos-header-footer' ), [
 				{ path: 'menu_fs', type: 'number', label: __( 'Text size (px)', 'kaos-header-footer' ), min: 0, max: 40, help: __( '0 = same as the theme.', 'kaos-header-footer' ) },
@@ -840,9 +841,13 @@
 				{ path: 'c_mega_line', type: 'color', label: __( 'Lines between columns', 'kaos-header-footer' ), when: mega }
 			]),
 			section(__( 'Hover effect', 'kaos-header-footer' ), [
-				{ path: 'menu_fx', type: 'select', label: __( 'Item effect', 'kaos-header-footer' ), options: fx },
+				{ path: 'menu_fx', type: 'select', label: __( 'Item effect', 'kaos-header-footer' ), options: fx, rerender: true },
 				{ path: 'menu_fx_c', type: 'color', label: __( 'Effect color', 'kaos-header-footer' ), help: __( 'Line, fill, glow… Empty = accent color.', 'kaos-header-footer' ) },
-				{ path: 'mfx_ms', type: 'number', label: __( 'Duration (ms)', 'kaos-header-footer' ), min: 100, max: 1200 }
+				{ path: 'mfx_ms', type: 'number', label: __( 'Duration (ms)', 'kaos-header-footer' ), min: 100, max: 1200 },
+				{ path: 'pfx_size', type: 'number', label: __( 'Particle size (px)', 'kaos-header-footer' ), min: 1, max: 8, when: particles },
+				{ path: 'pfx_speed', type: 'number', label: __( 'Particle speed (1-10)', 'kaos-header-footer' ), min: 1, max: 10, when: particles },
+				{ path: 'pfx_amount', type: 'number', label: __( 'Number of particles (1-10)', 'kaos-header-footer' ), min: 1, max: 10, when: particles },
+				{ path: 'pfx_radius', type: 'number', label: __( 'Scatter radius (px)', 'kaos-header-footer' ), min: 20, max: 240, when: particles, help: __( 'How far the particles are pushed away when the pointer passes over a word.', 'kaos-header-footer' ) }
 			]),
 			section(__( 'Images on hover', 'kaos-header-footer' ), [
 				{ path: 'hover_img', type: 'select', label: __( 'Show an image or a video', 'kaos-header-footer' ), rerender: true, options: [['none', __( 'None', 'kaos-header-footer' )], ['cursor', __( 'Card that follows the cursor', 'kaos-header-footer' )], ['panel', __( 'Panel (full-screen menu) / card under the header', 'kaos-header-footer' )]],

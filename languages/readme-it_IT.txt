@@ -11,7 +11,7 @@ KaosH&F costruisce l'header e il footer del tuo sito in due modi: scegli un pres
 * Sei layout: classico, diviso (menu, logo al centro, menu), disposizione personalizzata, centrato, minimale (burger + menu a schermo intero) e una pillola di vetro fluttuante.
 * Oltre 20 atmosfere che impostano sfondo, testo e accento con un clic, oppure i tuoi colori e gradienti a più colori.
 * Effetti di scroll: sticky fisso o intelligente (si nasconde quando scorri verso il basso), trasparente sopra l'hero, che si rimpicciolisce, un logo diverso dopo lo scroll, colori che si adattano alla sezione sottostante, vetro liquido, una barra di avanzamento della lettura e ingressi e uscite animati.
-* Più di una dozzina di effetti al passaggio per il menu, un mega menu, stili a tendina, separatori e 7 stili di icona burger.
+* Più di una dozzina di effetti al passaggio per il menu (comprese le particelle che si disperdono al passaggio del puntatore), un mega menu, stili a tendina, separatori e 7 stili di icona burger.
 * Un menu a schermo intero di cui scegli dimensione e posizione, con immagini o brevi video che cambiano al passaggio sulle voci, più contatti, social e un link legale.
 * Allineamento del testo (sinistra, centro, destra) e immagine di sfondo per il menu a schermo intero.
 
@@ -86,6 +86,9 @@ Sì. L'interfaccia è in inglese con una traduzione italiana completa, e le stri
 5. Il menu a schermo intero con immagini che cambiano al passaggio.
 
 == Changelog ==
+
+= 0.10.0 =
+* Nuovo effetto sulle voci del menu, "Particelle": le parole sono disegnate con particelle che si disperdono al passaggio del puntatore e poi tornano al loro posto. Puoi regolare dimensione, velocità, quantità e raggio di dispersione.
 
 = 0.9.8 =
 * La riga del copyright del footer non usa più una funzione deprecata da WordPress 6.7.

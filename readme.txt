@@ -5,7 +5,7 @@ Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 0.9.8
+Stable tag: 0.10.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ KaosH&F builds the header and the footer of your site in two ways: pick an emoti
 * Six layouts: classic, split (menu, centered logo, menu), custom arrangement, centered, minimal (burger + full-screen menu) and a floating glass pill.
 * Over 20 moods that set background, text and accent in one click, or your own colors and multi-color gradients.
 * Scroll effects: fixed or smart sticky (hides when you scroll down), transparent over the hero, shrinking, a different logo after the scroll, colors that adapt to the section underneath, liquid glass, a reading progress bar and animated entrances and exits.
-* More than a dozen hover effects for the menu, a mega menu, dropdown styles, separators and 7 burger icon styles.
+* More than a dozen hover effects for the menu (including particles that scatter away from the pointer), a mega menu, dropdown styles, separators and 7 burger icon styles.
 * A full-screen menu you can size and place, with images or short videos that change as you hover the items, plus contacts, social links and a legal link.
 * Text alignment (left, center, right) and background image for the full-screen menu.
 
@@ -96,6 +96,9 @@ Yes. The interface is in English with a complete Italian translation, and the st
 
 == Changelog ==
 
+= 0.10.0 =
+* New menu item effect "Particles": the words are drawn with particles that scatter away from the pointer and flow back. You can set the particle size, speed, number and the scatter radius.
+
 = 0.9.8 =
 * The footer copyright line no longer uses a function deprecated since WordPress 6.7.
 
@@ -138,6 +141,9 @@ Yes. The interface is in English with a complete Italian translation, and the st
 * Footer parity with the header: custom grid, top dividers, bottom bar, link effects, back-to-top arrow and an admin bar shortcut.
 
 == Upgrade Notice ==
+
+= 0.10.0 =
+Adds the "Particles" hover effect for menu items.
 
 = 0.9.8 =
 Removes a deprecation notice from the footer copyright line.

@@ -2789,3 +2789,26 @@ msgstr "Un'apertura che emoziona"
 msgid "Section %d"
 msgstr "Sezione %d"
 
+#: includes/class-khf-presets.php:150
+msgid "Particles (they scatter on hover)"
+msgstr "Particelle (si disperdono al passaggio)"
+
+#: assets/js/editor.js:847
+msgid "Particle size (px)"
+msgstr "Dimensione delle particelle (px)"
+
+#: assets/js/editor.js:848
+msgid "Particle speed (1-10)"
+msgstr "Velocità delle particelle (1-10)"
+
+#: assets/js/editor.js:849
+msgid "Number of particles (1-10)"
+msgstr "Quantità di particelle (1-10)"
+
+#: assets/js/editor.js:850
+msgid "Scatter radius (px)"
+msgstr "Raggio di dispersione (px)"
+
+#: assets/js/editor.js:850
+msgid "How far the particles are pushed away when the pointer passes over a word."
+msgstr "Quanto lontano vengono spinte le particelle quando il puntatore passa sopra una parola."

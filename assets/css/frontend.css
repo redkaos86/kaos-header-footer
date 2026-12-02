@@ -31,6 +31,8 @@
 /* ---- Hover effects on the menu items ---- */
 .khf-menu>li>a{position:relative;--c:var(--khf-mfx-c,var(--khf-accent));--d:var(--khf-mfx-d,.3s)}
 .khf-ml{position:relative;display:inline-block}
+.khf-mfx-particles .khf-pfx-c{position:absolute;z-index:1;max-width:none;pointer-events:none}
+.khf-mfx-particles .khf-pfx-on .khf-ml{color:transparent!important;text-shadow:none!important}
 [class*="khf-mfx-"]:not(.khf-mfx-pill) .khf-menu>li>a{background:none}
 [class*="khf-mfx-"]:not(.khf-mfx-pill) .khf-menu>li>a:hover{background:none}
 .khf-mfx-underline .khf-menu>li>a::after,.khf-mfx-underline-center .khf-menu>li>a::after,.khf-mfx-overline .khf-menu>li>a::after,.khf-mfx-strike .khf-menu>li>a::after{content:"";position:absolute;left:.95em;right:.95em;height:2px;background:var(--c);transform:scaleX(0);transition:transform var(--d) cubic-bezier(.22,.8,.2,1)}

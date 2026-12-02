@@ -41,6 +41,7 @@
 .khf-header.khf-sub-mega .khf-menu>li>.sub-menu>li>a{text-transform:none;font-size:1.1rem;letter-spacing:0}
 .khf-header.khf-sub-mega .khf-menu .sub-menu .sub-menu{padding-left:1rem}
 .khf-header .khf-nav__pre,.khf-header .khf-nav__post{display:block}
+.khf-header.khf-mfx-particles .khf-nav{overflow-x:hidden}
 .khf-nav__label{margin:0;font-size:.78rem;letter-spacing:.04em;opacity:.55}
 .khf-nav__pre{margin-bottom:-16px}
 .khf-nav__post{display:flex;flex-direction:column;gap:10px;width:100%;font-size:.9rem}

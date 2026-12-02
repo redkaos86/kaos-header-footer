@@ -136,6 +136,10 @@ class KAOSHF_Options {
 			'menu_fx'       => 'pill',
 			'menu_fx_c'     => '',
 			'mfx_ms'        => 300,
+			'pfx_size'      => 2,
+			'pfx_speed'     => 5,
+			'pfx_amount'    => 6,
+			'pfx_radius'    => 90,
 			'burger'        => 'lines',
 			'burger_size'   => 44,
 			'burger_w'      => 2,
@@ -335,6 +339,10 @@ class KAOSHF_Options {
 		$o['burger_shape']  = self::enum( $raw['burger_shape'] ?? '', array( 'none', 'circle', 'rounded', 'square' ), $d['burger_shape'] );
 		$o['hover_img']     = self::enum( $raw['hover_img'] ?? '', array( 'none', 'panel', 'cursor' ), $d['hover_img'] );
 		$o['mfx_ms']        = max( 100, min( 1200, (int) ( $raw['mfx_ms'] ?? $d['mfx_ms'] ) ) );
+		$o['pfx_size']      = max( 1, min( 8, (int) ( $raw['pfx_size'] ?? $d['pfx_size'] ) ) );
+		$o['pfx_speed']     = max( 1, min( 10, (int) ( $raw['pfx_speed'] ?? $d['pfx_speed'] ) ) );
+		$o['pfx_amount']    = max( 1, min( 10, (int) ( $raw['pfx_amount'] ?? $d['pfx_amount'] ) ) );
+		$o['pfx_radius']    = max( 20, min( 240, (int) ( $raw['pfx_radius'] ?? $d['pfx_radius'] ) ) );
 		$o['burger_size']   = max( 28, min( 80, (int) ( $raw['burger_size'] ?? $d['burger_size'] ) ) );
 		$o['burger_w']      = max( 1, min( 8, (int) ( $raw['burger_w'] ?? $d['burger_w'] ) ) );
 		$o['hover_img_size'] = max( 120, min( 600, (int) ( $raw['hover_img_size'] ?? $d['hover_img_size'] ) ) );
