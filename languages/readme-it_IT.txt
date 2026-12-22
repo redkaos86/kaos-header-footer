@@ -87,6 +87,9 @@ Sì. L'interfaccia è in inglese con una traduzione italiana completa, e le stri
 
 == Changelog ==
 
+= 0.10.1 =
+* Provato con WordPress 7.2.
+
 = 0.10.0 =
 * Nuovo effetto sulle voci del menu, "Particelle": le parole sono disegnate con particelle che si disperdono al passaggio del puntatore e poi tornano al loro posto. Puoi regolare dimensione, velocità, quantità e raggio di dispersione.
 

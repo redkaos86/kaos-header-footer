@@ -2,10 +2,10 @@
 Contributors: drkaos86
 Tags: header, footer, elementor, sticky header, scroll effects
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: elementor
-Stable tag: 0.10.0
+Stable tag: 0.10.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,9 @@ Yes. The interface is in English with a complete Italian translation, and the st
 
 == Changelog ==
 
+= 0.10.1 =
+* Tested with WordPress 7.2.
+
 = 0.10.0 =
 * New menu item effect "Particles": the words are drawn with particles that scatter away from the pointer and flow back. You can set the particle size, speed, number and the scatter radius.
 
@@ -141,6 +144,9 @@ Yes. The interface is in English with a complete Italian translation, and the st
 * Footer parity with the header: custom grid, top dividers, bottom bar, link effects, back-to-top arrow and an admin bar shortcut.
 
 == Upgrade Notice ==
+
+= 0.10.1 =
+Tested with WordPress 7.2.
 
 = 0.10.0 =
 Adds the "Particles" hover effect for menu items.
